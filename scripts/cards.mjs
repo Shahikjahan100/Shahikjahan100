@@ -72,7 +72,14 @@ async function loadLive() {
   const nodes = u.repositories.nodes;
   const own = nodes.filter((r) => !r.isFork);
   const langs = {};
-  for (const r of own) for (const e of r.languages.edges) langs[e.node.name] = (langs[e.node.name] || 0) + e.size;
+  // rank by how many repos use a language as their main one (ignores vendored code)
+  for (const r of own) {
+    const p = r.primaryLanguage?.name;
+    if (!p) continue;
+    const sz = r.languages.edges.find((e) => e.node.name === p)?.size || 0;
+    langs[p] = langs[p] || [0, 0];
+    langs[p][0]++; langs[p][1] += sz;
+  }
   const commits = [];
   for (const r of own.slice(0, 8)) for (const c of r.defaultBranchRef?.target?.history?.nodes || []) {
     if (!/^(Refresh profile cards|Merge )/.test(c.messageHeadline)) commits.push(c.messageHeadline);
@@ -83,7 +90,7 @@ async function loadLive() {
     repoCount: u.repositories.totalCount,
     days: u.contributionsCollection.contributionCalendar.weeks.flatMap((w) => w.contributionDays).map((x) => ({ date: x.date, count: x.contributionCount })),
     repos: nodes.map((r) => ({ name: r.name, stars: r.stargazerCount, lang: r.primaryLanguage?.name || '', langColor: r.primaryLanguage?.color || C.dust, description: r.description || '' })),
-    languages: Object.entries(langs).sort((a, b) => b[1] - a[1]),
+    languages: Object.entries(langs).sort((a, b) => b[1][0] - a[1][0] || b[1][1] - a[1][1]),
     totalStars: own.reduce((s, r) => s + r.stargazerCount, 0),
     commits, avatar,
   };
