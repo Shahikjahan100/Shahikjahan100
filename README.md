@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-<a href="https://shahikjahan100.github.io"><img src="https://img.shields.io/badge/Portfolio-E8D5B7?style=for-the-badge&logo=googlechrome&logoColor=15120F" alt="Portfolio" /></a>
+<a href="https://shahikjahan100.github.io"><img src="https://raw.githubusercontent.com/Shahikjahan100/Shahikjahan100/main/assets/portfolio-badge.svg" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/shahik-jahan-370570260"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:shahikjahan100@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://pub.dev/packages/langswitch"><img src="https://raw.githubusercontent.com/Shahikjahan100/Shahikjahan100/main/assets/langswitch-badge.svg" /></a>
