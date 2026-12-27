@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0ea5e9&height=190&section=header&text=Muhammad%20Shahik%20Jahan&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Flutter%20%26%20SaaS%20Engineer%20%E2%80%A2%20Full-Stack%20Developer&descAlignY=58&descSize=17" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0ea5e9&height=190&section=header&text=Muhammad%20Shahik%20Jahan&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Flutter%20and%20SaaS%20Engineer%20%E2%80%A2%20Full-Stack%20Developer&descAlignY=58&descSize=17" alt="header" />
 </p>
 
 <p align="center">
@@ -77,12 +77,11 @@ I design systems end-to-end — mobile, web, backend, CI/CD and store releases �
 ### 📊 GitHub stats
 
 <p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Shahikjahan100&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shahikjahan100&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</p>
-
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=Shahikjahan100&theme=tokyonight&hide_border=true&background=0d1117" />
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shahikjahan100/Shahikjahan100/output/github-contribution-grid-snake-dark.svg" />
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shahikjahan100/Shahikjahan100/output/github-contribution-grid-snake.svg" />
+<img alt="contribution snake" src="https://raw.githubusercontent.com/Shahikjahan100/Shahikjahan100/output/github-contribution-grid-snake-dark.svg" />
+</picture>
 </p>
 
 <p align="center">
