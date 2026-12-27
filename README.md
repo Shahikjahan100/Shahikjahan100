@@ -1,19 +1,19 @@
 <!-- Header -->
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0ea5e9&height=190&section=header&text=Muhammad%20Shahik%20Jahan&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Flutter%20and%20SaaS%20Engineer%20%E2%80%A2%20Full-Stack%20Developer&descAlignY=58&descSize=17" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0d0d0d,50:1a1a1a,100:2b2b2b&height=200&section=header&text=Muhammad%20Shahik%20Jahan&fontSize=46&fontColor=E8D5B7&fontAlignY=40&animation=fadeIn&desc=Flutter%20%C2%B7%20SaaS%20%C2%B7%20Full-Stack%20Engineer&descAlignY=62&descSize=16&stroke=E8D5B7&strokeWidth=0.6" alt="header" />
 </p>
 
 <p align="center">
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=900&color=0EA5E9&center=true&vCenter=true&width=640&lines=Architecting+multi-tenant+white-label+platforms;25%2B+branded+apps+%E2%80%A2+iOS+%E2%80%A2+Android+%E2%80%A2+Web;50%2C000%2B+users+served+in+production;Flutter+%E2%80%A2+Firebase+%E2%80%A2+Node.js+%E2%80%A2+React+%E2%80%A2+MongoDB" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=900&color=E8D5B7&center=true&vCenter=true&width=640&lines=Architecting+multi-tenant+white-label+platforms;25%2B+branded+apps+%E2%80%A2+iOS+%E2%80%A2+Android+%E2%80%A2+Web;50%2C000%2B+users+served+in+production;Flutter+%E2%80%A2+Firebase+%E2%80%A2+Node.js+%E2%80%A2+React+%E2%80%A2+MongoDB" alt="Typing SVG" />
 </a>
 </p>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/shahik-jahan-370570260"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:shahikjahan100@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://pub.dev/packages/langswitch"><img src="https://img.shields.io/badge/pub.dev-langswitch-0175C2?style=for-the-badge&logo=dart&logoColor=white" /></a>
-<img src="https://komarev.com/ghpvc/?username=Shahikjahan100&style=for-the-badge&color=0ea5e9&label=Profile+views" />
+<a href="https://pub.dev/packages/langswitch"><img src="https://img.shields.io/pub/v/langswitch?style=for-the-badge&logo=dart&logoColor=white&label=langswitch&color=0175C2" /></a>
+<img src="https://komarev.com/ghpvc/?username=Shahikjahan100&style=for-the-badge&color=8a7a62&label=Profile+views" />
 </p>
 
 ---
@@ -85,7 +85,7 @@ I design systems end-to-end â€” mobile, web, backend, CI/CD and store releases â
 </p>
 
 <p align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shahikjahan100&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shahikjahan100&hide_border=true&bg_color=0d1117&color=E8D5B7&title_color=E8D5B7&line=E8D5B7&point=ffffff&area=true&area_color=8a7a62" />
 </p>
 
 ---
@@ -96,5 +96,5 @@ Open to **remote Flutter, full-stack and SaaS roles** and freelance projects wit
 Happy to talk architecture, white-label platforms, or anything Flutter.
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:0f172a&height=110&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:2b2b2b,50:1a1a1a,100:0d0d0d&height=90&section=footer" />
 </p>
