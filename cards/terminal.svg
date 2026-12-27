@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="400" viewBox="0 0 840 400" role="img">
+<defs>
+  <linearGradient id="bgg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1F1B17"/><stop offset="1" stop-color="#15120F"/></linearGradient>
+  <radialGradient id="glow" cx="0.12" cy="0" r="0.9"><stop offset="0" stop-color="#E8D5B7" stop-opacity="0.09"/><stop offset="1" stop-color="#E8D5B7" stop-opacity="0"/></radialGradient>
+  <linearGradient id="ag" gradientUnits="userSpaceOnUse" x1="18" y1="54" x2="340" y2="370"><stop offset="0" stop-color="#E8D5B7"/><stop offset="0.6" stop-color="#8FB3AE"/><stop offset="1" stop-color="#5E7C79"/></linearGradient>
+</defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif} .m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace} .blink{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.beam{animation:beam 5s linear infinite}@keyframes beam{from{transform:translateY(0)}to{transform:translateY(311.7px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0.5" y="0.5" width="839" height="399" rx="14" fill="url(#bgg)" stroke="#3A332C"/>
+<rect x="0.5" y="0.5" width="839" height="399" rx="14" fill="url(#glow)"/>
+
+<path d="M1,14 a13,13 0 0 1 13,-13 H826 a13,13 0 0 1 13,13 V39 H1 Z" fill="#1A1613"/>
+<line x1="1" y1="39" x2="839" y2="39" stroke="#3A332C"/>
+<circle cx="24" cy="20" r="5.5" fill="#C4604F"/><circle cx="42" cy="20" r="5.5" fill="#D9A85B"/><circle cx="60" cy="20" r="5.5" fill="#6E9A6A"/>
+<rect x="84" y="10" width="104" height="20" rx="5" fill="#231F1A" stroke="#2C2621"/>
+<text x="136" y="24" text-anchor="middle" class="m" font-size="11" fill="#8C7D66">README.md</text>
+<text x="818" y="24" text-anchor="end" class="m" font-size="11" fill="#62584B">~/shahikjahan100</text>
+<rect x="18" y="54" width="322" height="313.7" rx="10" fill="#110F0C" stroke="#2C2621"/>
+<clipPath id="asc"><rect x="18" y="54" width="322" height="313.7" rx="10"/></clipPath>
+<g clip-path="url(#asc)"><text x="33" y="68.0" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">***######*##############%%%%%%%%%%#%%%%%%%%%%%%@@@%%%@@#+*******</text>
+<text x="33" y="76.1" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">*****#####*##########%##%%%%%%%%%##%%%%%%%%%%%%*+*%%%%#********#</text>
+<text x="33" y="84.2" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">****#######################%%%%%%##%##*###%%%@%+:---::.=******##</text>
+<text x="33" y="92.3" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">*******#################*###***++==--:=*##%%@@@+ ......-******##</text>
+<text x="33" y="100.4" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">**************++++++===-:::::.::--:-::=*##%%@@@#.......-*******#</text>
+<text x="33" y="108.5" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">+++===-----:::::......        .-------=*##%%@@@%:......:*******#</text>
+<text x="33" y="116.6" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">:.......     .. ....           .--=++==*##%%@@@%-:--=++********#</text>
+<text x="33" y="124.7" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">...    .......:::--.            ..+***=+##%%@@@@%@@@@@@@#******#</text>
+<text x="33" y="132.8" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">     .::::::::-----               .=###*##%%@@@@@@@@@@@@#******#</text>
+<text x="33" y="140.9" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">......::------===++.     ....  . .:*%%%###%%@@@@@@@@*+=:+*****##</text>
+<text x="33" y="149.0" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">:--==+++***###%%%%%: .:. .:---==+##%%%%#*##%@@@@@@@@-.  =*****##</text>
+<text x="33" y="157.1" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">###########%####%##*..::...=--=*%%%%%%%####%@@@@@@@@-   -*****##</text>
+<text x="33" y="165.2" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">==-=*####*++*###%##%- ::-::*#*%##%%%%%%####%%@@@@@@@=...=******#</text>
+<text x="33" y="173.3" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">.=-:+####+-=+##%%%#*: .:. .---=#%%%%%%%%###%%@@@@@@@+...-******#</text>
+<text x="33" y="181.4" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">:**--#######%%###*#-           -=*%%@@%%###%%@@@@@@@*.. :******#</text>
+<text x="33" y="189.5" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">-*+=:*######*= .:=**-          : .::-+#%###%%@@@@@@@#...:******#</text>
+<text x="33" y="197.6" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">:---.=####*-    .::-=-.   .::::-      :*#*##%@@@@@@@%.. :******#</text>
+<text x="33" y="205.7" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">.-++=-*##*                  :-=*=    ..-####%%@@@@@@@:..:+******</text>
+<text x="33" y="213.8" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">-=++-.+##-             .:.::...=#*.   ..-*##%%@@@@@@@+-==++*****</text>
+<text x="33" y="221.9" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">---=:.-#*.             ...::-=++*%*   .. :*#%%@@@@@@@*=++++*****</text>
+<text x="33" y="230.0" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">..:...:**                ..:-=+++%@=  .  .=#%%@@@@@@@*---+++****</text>
+<text x="33" y="238.1" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">:::::--++                  ..:-=%@%*:..  .:*%%@@@@@@@#:::=*+****</text>
+<text x="33" y="246.2" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">========-                     .-##=.::.  ..-#%@@@@@@@%:::=******</text>
+<text x="33" y="254.3" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">--:::::--                           .. .:.. +%@@@@@%%#===+++****</text>
+<text x="33" y="262.4" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">-:::::::-.                             :::::+#%%%%%%%%##%#*+****</text>
+<text x="33" y="270.5" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">:::----:::                             .-..:*##%%%@@@@%%%%******</text>
+<text x="33" y="278.6" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">::::::....                             .-..=%%%@@@@@@@@@@@#*****</text>
+<text x="33" y="286.7" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">..........                             :--+%%%@@@@@@@%%%%%#*****</text>
+<text x="33" y="294.8" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">....::::--                         .:.:+#%@%@@@@@@@@@@%@@@#****#</text>
+<text x="33" y="302.9" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">----====++.                        ...:-%@@@@@@@@@@@@@@@@@%****#</text>
+<text x="33" y="311.0" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">===++++++*.                        ...:.-#@@@@@@@@@@@@@@@@@****#</text>
+<text x="33" y="319.1" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">++++++****-                       ......:*@@@@@@@@@@@@@@@@@***##</text>
+<text x="33" y="327.2" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">++++*******.                       ....::=@@@@@@@@@@@@@@@@@#**##</text>
+<text x="33" y="335.3" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">+++*******#=                      ... ..-%@@@@@@@@@@@@@@@@@#**##</text>
+<text x="33" y="343.4" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">+++++******+                         :=*@@@%@@@@@@@@@@@@@@@#**##</text>
+<text x="33" y="351.5" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">==++++++++++=                    ..-+*%@%#@#****######********##</text>
+<text x="33" y="359.6" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">=======+++++++-   .        ..::-*#+##+#@%%@*++++***++++++==+**##</text><rect x="18" y="54" width="322" height="2" fill="#8FB3AE" opacity="0.45" class="beam"/></g>
+<text x="358" y="72.0" class="m" font-size="10.8" style="white-space:pre" xml:space="preserve"><tspan fill="#E8D5B7" font-weight="700">shahikjahan100@github</tspan></text>
+<text x="358" y="87.0" class="m" font-size="10.8" style="white-space:pre" xml:space="preserve"><tspan fill="#3A332C">────────────────────────────────────────────────────────────</tspan></text>
+<text x="358" y="102.0" class="m" font-size="10.8" style="white-space:pre" xml:space="preserve"><tspan fill="#8FB3AE">Name</tspan><tspan fill="#62584B"> ................................. </tspan><tspan fill="#EFE9DF">Muhammad Shahik Jahan</tspan></text>
+<text x="358" y="117.0" class="m" font-size="10.8" style="white-space:pre" xml:space="preserve"><tspan fill="#8FB3AE">Role</tspan><tspan fill="#62584B"> ............................... </tspan><tspan fill="#EFE9DF">Flutter &amp; SaaS engineer</tspan></text>
+<text x="358" y="132.0" class="m" font-size="10.8" style="white-space:pre" xml:space="preserve"><tspan fill="#8FB3AE">Host</tspan><tspan fill="#62584B"> ............................... </tspan><tspan fill="#EFE9DF">DYO App | WASA Rajanpur</tspan></text>
+<text x="358" y="147.0" class="m" font-size="10.8" style="white-space:pre" xml:space="preserve"><tspan fill="#8FB3AE">Location</tspan><tspan fill="#62584B"> .......................................... </tspan><tspan fill="#EFE9DF">Pakistan</tspan></text>
+<text x="358" y="162.0" class="m" font-size="10.8" style="white-space:pre" xml:space="preserve"><tspan fill="#8FB3AE">Uptime</tspan><tspan fill="#62584B"> ......................... </tspan><tspan fill="#EFE9DF">3 years, 5 months on GitHub</tspan></text>
+<text x="358" y="177.0" class="m" font-size="10.8" style="white-space:pre" xml:space="preserve"><tspan fill="#8FB3AE">Languages</tspan><tspan fill="#62584B"> .......................... </tspan><tspan fill="#EFE9DF">Python, Cython, C, Dart</tspan></text>
+
+<text x="358" y="207.0" class="m" font-size="10.8" style="white-space:pre" xml:space="preserve"><tspan fill="#8C7D66">— About </tspan><tspan fill="#3A332C">────────────────────────────────────────────────────</tspan></text>
+<text x="358" y="222.0" class="m" font-size="10.8" style="white-space:pre" xml:space="preserve"><tspan fill="#EFE9DF">One codebase, 25+ branded apps, 50,000+ users.</tspan></text>
+
+<text x="358" y="252.0" class="m" font-size="10.8" style="white-space:pre" xml:space="preserve"><tspan fill="#8C7D66">— Contact </tspan><tspan fill="#3A332C">──────────────────────────────────────────────────</tspan></text>
+<text x="358" y="267.0" class="m" font-size="10.8" style="white-space:pre" xml:space="preserve"><tspan fill="#8FB3AE">Website</tspan><tspan fill="#62584B"> ........................... </tspan><tspan fill="#EFE9DF">shahikjahan100.github.io</tspan></text>
+<text x="358" y="282.0" class="m" font-size="10.8" style="white-space:pre" xml:space="preserve"><tspan fill="#8FB3AE">LinkedIn</tspan><tspan fill="#62584B"> ......................... </tspan><tspan fill="#EFE9DF">in/shahik-jahan-370570260</tspan></text>
+
+<text x="358" y="312.0" class="m" font-size="10.8" style="white-space:pre" xml:space="preserve"><tspan fill="#8C7D66">— GitHub stats </tspan><tspan fill="#3A332C">─────────────────────────────────────────────</tspan></text>
+<text x="358" y="327.0" class="m" font-size="10.8" style="white-space:pre" xml:space="preserve"><tspan fill="#8FB3AE">Repos</tspan><tspan fill="#62584B"> ................... </tspan><tspan fill="#EFE9DF">21</tspan><tspan fill="#3A332C"> │ </tspan><tspan fill="#8FB3AE">Contributions</tspan><tspan fill="#62584B"> ........ </tspan><tspan fill="#EFE9DF">1,714</tspan></text>
+<text x="358" y="342.0" class="m" font-size="10.8" style="white-space:pre" xml:space="preserve"><tspan fill="#8FB3AE">Active days</tspan><tspan fill="#62584B"> ............ </tspan><tspan fill="#EFE9DF">272</tspan><tspan fill="#3A332C"> │ </tspan><tspan fill="#8FB3AE">Best day</tspan><tspan fill="#62584B"> ................ </tspan><tspan fill="#EFE9DF">29</tspan></text>
+<text x="358" y="357.0" class="m" font-size="10.8" style="white-space:pre" xml:space="preserve"><tspan fill="#8FB3AE">Streak</tspan><tspan fill="#62584B"> .................. </tspan><tspan fill="#EFE9DF">3d</tspan><tspan fill="#3A332C"> │ </tspan><tspan fill="#8FB3AE">Best streak</tspan><tspan fill="#62584B"> ............ </tspan><tspan fill="#EFE9DF">18d</tspan></text>
+<text x="358" y="378.0" class="m" font-size="10.8"><tspan fill="#8FB3AE">$</tspan><tspan fill="#EFE9DF"> ship --everywhere</tspan><tspan fill="#E8D5B7" class="blink"> ▋</tspan></text>
+</svg>
