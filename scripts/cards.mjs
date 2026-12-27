@@ -225,18 +225,29 @@ ${tileSvg}`;
 // ---------- 2. terminal bio ----------
 async function terminal(d, s) {
   const W = 840, H = 400;
-  const COLS = 64, ROWS = 37;
-  const crop = await sharp(d.avatar).resize(276, 300, { fit: 'cover' }).toBuffer();
-  const raw = await sharp(crop).resize(COLS, ROWS, { fit: 'fill' }).greyscale().normalise().linear(1.15, -12).raw().toBuffer();
-  const ramp = ' .:-=+*#%@';
-  const lines = [];
-  for (let r = 0; r < ROWS; r++) {
-    let row = '';
-    for (let c = 0; c < COLS; c++) row += ramp[Math.min(ramp.length - 1, Math.floor((raw[r * COLS + c] / 256) * ramp.length))];
-    lines.push(row);
-  }
-  const ax = 33, ay = 68, lh = 8.1;
-  const ascii = lines.map((l, i) => `<text x="${ax}" y="${(ay + i * lh).toFixed(1)}" class="m" font-size="7.2" fill="url(#ag)" style="white-space:pre" xml:space="preserve">${esc(l)}</text>`).join('\n');
+  // left panel: ANSI-shadow monogram + live 30-day bars (no photo)
+  const ROWS = 37, lh = 8.1;
+  const MONO_ART = [
+    '███████╗     ██╗',
+    '██╔════╝     ██║',
+    '███████╗     ██║',
+    '╚════██║██   ██║',
+    '███████║╚█████╔╝',
+    '╚══════╝ ╚════╝ ',
+  ];
+  const fs2 = 20, cw2 = fs2 * 0.6, artW = 16 * cw2;
+  const ax = 179 - artW / 2, ay = 112;
+  const ascii = MONO_ART.map((l, i) => `<text x="${ax.toFixed(1)}" y="${ay + i * 21}" class="m" font-size="${fs2}" fill="url(#ag)" style="white-space:pre" xml:space="preserve" textLength="${artW.toFixed(1)}" lengthAdjust="spacingAndGlyphs">${esc(l)}</text>`).join('\n')
+    + `\n<text x="179" y="268" text-anchor="middle" class="m" font-size="12" font-weight="700" fill="${C.champ}" letter-spacing="4">${esc(PROFILE.name.split(' ').slice(-2).join(' ').toUpperCase())}</text>`
+    + `\n<text x="179" y="286" text-anchor="middle" class="m" font-size="10" fill="${C.dust}">${esc(PROFILE.role.toLowerCase())}</text>`;
+  const last30 = d.days.slice(-30), m30 = Math.max(1, ...last30.map((x) => x.count));
+  const bw = 7, bg = 2.4, bx0 = 179 - (30 * (bw + bg) - bg) / 2, bBase = 340;
+  const bars = last30.map((x, i) => {
+    const h = x.count ? 3 + (x.count / m30) * 26 : 1.5;
+    return `<rect x="${(bx0 + i * (bw + bg)).toFixed(1)}" y="${(bBase - h).toFixed(1)}" width="${bw}" height="${h.toFixed(1)}" rx="1" fill="${LEVELS[Math.max(1, level(x.count, m30))]}" opacity="${x.count ? 1 : 0.5}"/>`;
+  }).join('');
+  const dots = Array.from({ length: 13 }, (_, r) => Array.from({ length: 13 }, (_, c) => `<circle cx="${30 + c * 25}" cy="${66 + r * 24}" r="0.9" fill="${C.line}"/>`).join('')).join('');
+  const leftExtra = `${dots}${bars}<text x="${bx0.toFixed(1)}" y="${bBase + 14}" class="m" font-size="9" fill="${C.dim}">last 30 days</text><text x="${(bx0 + 30 * (bw + bg) - bg).toFixed(1)}" y="${bBase + 14}" text-anchor="end" class="m" font-size="9" fill="${C.dim}">${last30.reduce((a, b) => a + b.count, 0)} contributions</text>`;
 
   const KW = 60;
   const kv = (k, v) => { const dots = Math.max(2, KW - k.length - String(v).length - 2); return `<tspan fill="${C.tealHi}">${esc(k)}</tspan><tspan fill="${C.dim}"> ${'.'.repeat(dots)} </tspan><tspan fill="${C.bone}">${esc(v)}</tspan>`; };
@@ -272,7 +283,7 @@ async function terminal(d, s) {
 <text x="${W - 22}" y="24" text-anchor="end" class="m" font-size="11" fill="${C.dim}">~/${esc(PROFILE.handle)}</text>
 <rect x="18" y="54" width="322" height="${ROWS * lh + 14}" rx="10" fill="#110F0C" stroke="${C.line2}"/>
 <clipPath id="asc"><rect x="18" y="54" width="322" height="${ROWS * lh + 14}" rx="10"/></clipPath>
-<g clip-path="url(#asc)">${ascii}<rect x="18" y="54" width="322" height="2" fill="${C.tealHi}" opacity="0.45" class="beam"/></g>
+<g clip-path="url(#asc)">${leftExtra}${ascii}<rect x="18" y="54" width="322" height="2" fill="${C.tealHi}" opacity="0.45" class="beam"/></g>
 ${infoSvg}
 <text x="${ix}" y="${cursorY.toFixed(1)}" class="m" font-size="10.8"><tspan fill="${C.tealHi}">$</tspan><tspan fill="${C.bone}"> ship --everywhere</tspan><tspan fill="${C.champ}" class="blink"> ▋</tspan></text>`;
   return frame(W, H, body,
