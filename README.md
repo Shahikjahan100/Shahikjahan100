@@ -1,12 +1,6 @@
-<!-- Header -->
+<!-- Cards in /cards are rebuilt daily from live GitHub data by .github/workflows/cards.yml -->
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0d0d0d,50:1a1a1a,100:2b2b2b&height=200&section=header&text=Muhammad%20Shahik%20Jahan&fontSize=46&fontColor=E8D5B7&fontAlignY=40&animation=fadeIn&desc=Flutter%20%C2%B7%20SaaS%20%C2%B7%20Full-Stack%20Engineer&descAlignY=62&descSize=16&stroke=E8D5B7&strokeWidth=0.6" alt="header" />
-</p>
-
-<p align="center">
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=900&color=E8D5B7&center=true&vCenter=true&width=640&lines=Architecting+multi-tenant+white-label+platforms;25%2B+branded+apps+%E2%80%A2+iOS+%E2%80%A2+Android+%E2%80%A2+Web;50%2C000%2B+users+served+in+production;Flutter+%E2%80%A2+Firebase+%E2%80%A2+Node.js+%E2%80%A2+React+%E2%80%A2+MongoDB" alt="Typing SVG" />
-</a>
+<a href="https://shahikjahan100.github.io"><img src="cards/hero.svg" width="100%" alt="Muhammad Shahik Jahan, Flutter and SaaS engineer" /></a>
 </p>
 
 <p align="center">
@@ -16,9 +10,17 @@
 <img src="https://komarev.com/ghpvc/?username=Shahikjahan100&style=for-the-badge&color=8a7a62&label=Profile+views" />
 </p>
 
+<p align="center">
+<img src="cards/room.svg" width="100%" alt="Pixel-art desk showing my latest commits and GitHub stats" />
+</p>
+
 ---
 
 ### 👨‍💻 About me
+
+<p align="center">
+<img src="cards/terminal.svg" width="100%" alt="whoami: name, role, stack and GitHub stats" />
+</p>
 
 I'm a **Flutter & SaaS engineer** from Pakistan 🇵🇰 who builds products that ship to real users at scale.
 I design systems end-to-end — mobile, web, backend, CI/CD and store releases — and care about clean architecture as much as polished UX.
@@ -27,7 +29,6 @@ I design systems end-to-end — mobile, web, backend, CI/CD and store releases �
 <li>🏗️ <b>Primary Flutter &amp; SaaS developer at <a href="https://github.com/dyoapp">DYO App</a></b> — I architect and maintain <code>dyo_framework</code>, a <b>multi-tenant white-label platform</b> powering <b>25+ branded apps</b> on iOS, Android &amp; web for <b>50,000+ users</b></li>
 <li>🏛️ <b>Software Engineer at WASA Rajanpur</b> — building GIS web apps on the MERN stack, a billing database for <b>8,000+ consumers</b>, and running the full server infrastructure</li>
 <li>📦 Author of <b><a href="https://pub.dev/packages/langswitch">langswitch</a></b> — an open-source Flutter package for per-app language switching</li>
-<li>🚀 Founder of <b>Northlane Software</b> — <i>Software, aimed true.</i></li>
 <li>🤖 Exploring applied AI: computer vision, ML-based screening models and predictive systems</li>
 </ul>
 
@@ -61,6 +62,11 @@ I design systems end-to-end — mobile, web, backend, CI/CD and store releases �
 
 ### 🌟 Featured projects
 
+<p align="center">
+<a href="https://github.com/Shahikjahan100?tab=repositories"><img src="cards/projects.svg" width="100%" alt="Open-source projects" /></a>
+</p>
+
+
 | Project | Description | Stack |
 |---|---|---|
 | [**langswitch**](https://github.com/Shahikjahan100/langswitch) | Per-app language switching for Flutter on Android & iOS, published on pub.dev (MIT) | Dart · Flutter |
@@ -74,18 +80,14 @@ I design systems end-to-end — mobile, web, backend, CI/CD and store releases �
 
 ---
 
-### 📊 GitHub stats
+### 📊 Activity
 
 <p align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shahikjahan100/Shahikjahan100/output/github-contribution-grid-snake-dark.svg" />
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shahikjahan100/Shahikjahan100/output/github-contribution-grid-snake.svg" />
-<img alt="contribution snake" src="https://raw.githubusercontent.com/Shahikjahan100/Shahikjahan100/output/github-contribution-grid-snake-dark.svg" />
-</picture>
+<img src="cards/city.svg" width="100%" alt="Contribution city: the last year of contributions in 3D" />
 </p>
 
 <p align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shahikjahan100&hide_border=true&bg_color=0d1117&color=E8D5B7&title_color=E8D5B7&line=E8D5B7&point=ffffff&area=true&area_color=8a7a62" />
+<img src="cards/activity.svg" width="100%" alt="Contribution activity over the last 90 days" />
 </p>
 
 ---
