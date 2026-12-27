@@ -12,7 +12,7 @@
 <p align="center">
 <a href="https://www.linkedin.com/in/shahik-jahan-370570260"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:shahikjahan100@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://pub.dev/packages/langswitch"><img src="https://img.shields.io/pub/v/langswitch?style=for-the-badge&logo=dart&logoColor=white&label=langswitch&color=0175C2" /></a>
+<a href="https://pub.dev/packages/langswitch"><img src="https://img.shields.io/badge/Flutter_Package-langswitch-02569B?style=for-the-badge&logo=flutter&logoColor=white" /></a>
 <img src="https://komarev.com/ghpvc/?username=Shahikjahan100&style=for-the-badge&color=8a7a62&label=Profile+views" />
 </p>
 
