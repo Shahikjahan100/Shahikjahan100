@@ -475,6 +475,35 @@ async function room(d, s) {
 .scroll{animation:sc ${msgs.length * 2.2}s linear infinite}@keyframes sc{to{transform:translateY(-${msgs.length * 11}px)}}`);
 }
 
+
+// ---------- 7. social preview image (og.png, 1200x627) ----------
+async function og(d, s) {
+  const W = 1200, H = 627;
+  const cityInner = city(d, s)
+    .replace(/<style>[\s\S]*?<\/style>/, '')
+    .replace(/<rect x="0\.5"[^>]*\/>/g, '')
+    .replace(/<text[\s\S]*?<\/text>/g, '')
+    .replace(/^<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '');
+  const F = "DejaVu Sans, Helvetica, Arial, sans-serif", M = "DejaVu Sans Mono, Menlo, monospace";
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
+<defs>
+  <radialGradient id="g1" cx="0.7" cy="0" r="0.8"><stop offset="0" stop-color="${C.champ}" stop-opacity="0.14"/><stop offset="1" stop-color="${C.champ}" stop-opacity="0"/></radialGradient>
+  <radialGradient id="g2" cx="1" cy="1" r="0.7"><stop offset="0" stop-color="${C.tealHi}" stop-opacity="0.12"/><stop offset="1" stop-color="${C.tealHi}" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="${W}" height="${H}" fill="${C.bg}"/><rect width="${W}" height="${H}" fill="url(#g1)"/><rect width="${W}" height="${H}" fill="url(#g2)"/>
+<svg x="560" y="250" width="860" height="370" viewBox="240 0 800 344">${cityInner}</svg>
+<text x="70" y="120" font-family="${M}" font-size="24" fill="${C.dust}"><tspan fill="${C.tealHi}">$</tspan> whoami</text>
+<text x="70" y="205" font-family="${F}" font-weight="bold" font-size="72" fill="${C.bone}" letter-spacing="-2">Shahik Jahan</text>
+<text x="70" y="262" font-family="${F}" font-size="34" fill="${C.champ}">Flutter &amp; SaaS Engineer</text>
+<text x="70" y="350" font-family="${F}" font-size="26" fill="${C.dust}"><tspan font-weight="bold" fill="${C.bone}">${PROFILE.shipped}</tspan> apps shipped</text>
+<text x="70" y="395" font-family="${F}" font-size="26" fill="${C.dust}"><tspan font-weight="bold" fill="${C.bone}">${PROFILE.users}</tspan> users served</text>
+<text x="70" y="440" font-family="${F}" font-size="26" fill="${C.dust}"><tspan font-weight="bold" fill="${C.bone}">${fmt(s.total)}</tspan> contributions this year</text>
+<circle cx="78" cy="545" r="6" fill="${C.tealHi}"/>
+<text x="96" y="553" font-family="${M}" font-size="24" fill="${C.dust}">${esc(PROFILE.website)}</text>
+</svg>`;
+  return sharp(Buffer.from(svg)).png({ compressionLevel: 9 }).toBuffer();
+}
+
 // ---------- main ----------
 const d = process.env.SAMPLE ? await loadSample() : await loadLive();
 const s = stats(d.days);
@@ -487,5 +516,6 @@ const files = {
   'projects.svg': projects(d),
   'room.svg': await room(d, s),
 };
+files['og.png'] = await og(d, s);
 for (const [f, svg] of Object.entries(files)) await fs.writeFile(path.join(OUT, f), svg);
 console.log(`wrote ${Object.keys(files).length} cards, ${s.total} contributions, ${s.active} active days`);
